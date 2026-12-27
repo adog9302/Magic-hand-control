@@ -2843,3 +2843,5 @@ window.MagicVoiceBridge = Object.freeze({
     }
 });
 window.dispatchEvent(new Event("magicvoicebridge-ready"));
+window.startCamera = startCamera;
+window.stopCamera = stopCamera;
