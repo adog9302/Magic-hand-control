@@ -2358,7 +2358,8 @@ async function startCamera() {
         }
     }
 }
-
+window.startCamera = startCamera;
+window.stopCamera = stopCamera;
 function detectHands() {
     if (!running) return;
 
@@ -2843,5 +2844,3 @@ window.MagicVoiceBridge = Object.freeze({
     }
 });
 window.dispatchEvent(new Event("magicvoicebridge-ready"));
-window.startCamera = startCamera;
-window.stopCamera = stopCamera;
